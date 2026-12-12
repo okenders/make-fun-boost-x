@@ -10,7 +10,7 @@ Run locally:
 
     mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
-Bounty page: https://make.fun/bounty/boost-x-daily-20261211-2000
+Bounty page: [Boost make.fun newest posts on X](https://make.fun/bounty/boost-x-daily-20261211-2000)
 
 ![make.fun badge](https://make.fun/badge/boost-x-daily-20261211-2000.svg)
 ![rank badge](https://make.fun/badge/boost-x-daily-20261211-2000/okenders/make-fun-boost-x/rank.svg)
