@@ -9,3 +9,9 @@ and copies it to the output directory for the grader.
 Run locally:
 
     mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+
+Bounty page: https://make.fun/bounty/boost-x-daily-20261211-2000
+
+![make.fun badge](https://make.fun/badge/boost-x-daily-20261211-2000.svg)
+![rank badge](https://make.fun/badge/boost-x-daily-20261211-2000/okenders/make-fun-boost-x/rank.svg)
+![reward badge](https://make.fun/badge/boost-x-daily-20261211-2000/okenders/make-fun-boost-x/reward.svg)
